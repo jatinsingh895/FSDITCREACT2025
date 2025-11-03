@@ -1,0 +1,20 @@
+{
+  "name": "itcfsdv-master",
+  "version": "1.0.0",
+  "description": "Hi,WE ARE USING GIT REPO FOR FSD DEVELOPMENT",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jatinsingh895/FSDITCREACT2025.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jatinsingh895/FSDITCREACT2025/issues"
+  },
+  "homepage": "https://github.com/jatinsingh895/FSDITCREACT2025#readme"
+}
